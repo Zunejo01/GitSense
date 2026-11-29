@@ -1,0 +1,15 @@
+# Secrets
+backend/src/main/resources/application.properties
+
+# Build output
+backend/target/
+
+# Frontend (not pushing yet)
+client/
+
+# IDE
+.vscode/
+
+# Temporary files
+backend/deps.txt
+CommandDevpilot.txt
